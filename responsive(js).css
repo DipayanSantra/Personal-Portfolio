@@ -1,0 +1,162 @@
+nav .fa-solid {
+    display: none;
+}
+
+@media only screen and (max-width:900px) {
+    #header {
+        background-attachment: scroll;
+    }
+
+    .leftsection p {
+        margin-top: 200px;
+        font-size: 30px;
+    }
+
+    .leftsection h1 {
+        font-size: 60px;
+    }
+
+    .about-col-1 img {
+        height: 900px;
+    }
+
+    #element {
+        font-size: 40px;
+    }
+
+    #sidemenu {
+        display: flex;
+        flex-direction: column;
+        gap: 0.01rem;
+
+    }
+
+    nav .fa-solid {
+        display: block;
+        font-size: 25px;
+        cursor: pointer;
+    }
+
+    .right ul {
+        background: #ff004f;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 0;
+        height: 100vh;
+        padding-top: 50px;
+        z-index: 2;
+        cursor: pointer;
+        transition: width 1s ease;
+    }
+
+    nav:hover .right ul {
+        width: 200px;
+    }
+
+    .right ul li {
+        display: block;
+        margin: 25px;
+    }
+
+    .about-col-1,
+    .about-col-2 {
+        flex-basis: 100%;
+    }
+
+
+
+    .about-col-2 {
+        margin-top: 50px;
+
+    }
+
+}
+
+@media only screen and (max-width:600px) {
+    #header {
+        background-attachment: scroll;
+    }
+
+    .leftsection p {
+        margin-top: 200px;
+        font-size: 30px;
+    }
+
+    .leftsection h1 {
+        font-size: 60px;
+    }
+
+    #element {
+        font-size: 40px;
+    }
+
+    #sidemenu {
+        display: flex;
+        flex-direction: column;
+        gap: 0.01rem;
+
+    }
+
+    nav .fa-solid {
+        display: block;
+        font-size: 25px;
+        cursor: pointer;
+    }
+
+    .right ul {
+        background: #ff004f;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 0;
+        height: 100vh;
+        padding-top: 50px;
+        z-index: 2;
+        cursor: pointer;
+        transition: width 1s ease;
+    }
+
+    nav:hover .right ul {
+        width: 200px;
+    }
+
+    .right ul li {
+        display: block;
+        margin: 25px;
+    }
+
+    .abme {
+        font-size: 40px;
+    }
+
+    .about-col-1,
+    .about-col-2 {
+        flex-basis: 100%;
+    }
+
+
+
+    .about-col-1 img {
+        height: fit-content;
+    }
+
+    .about-col-2 {
+        font-size: 14px;
+        margin-top: 80px;
+    }
+
+    .tab-links {
+        font-size: 16px;
+        margin-right: 20px;
+    }
+
+    .contact-left,
+    .contact-right {
+        flex-basis: 100%;
+    }
+
+    .copyright {
+        font-size: 14px;
+    }
+}
